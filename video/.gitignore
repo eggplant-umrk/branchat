@@ -1,0 +1,15 @@
+node_modules/
+out/
+# 録画の素材は大きいので git に入れない（必要ならリーダーが決める）
+public/rec/*.webm
+public/rec/*.mp4
+record/tmp/
+public/rec/*.json
+# ナレーションの作ったままの 1 本の声と、API の応答の控え（場面ごとに切った声は public/voice/）
+narration/out/
+
+# YouTube オーディオ ライブラリの曲は配らない（手元で video/public/bgm/ に置く。曲名と入手のしかたは docs/decisions.md）
+public/bgm/
+
+# 声と音の入ったファイルは公開のリポジトリに入れない（動画は YouTube のリンクで見せる。声は npm run voice で手元に作る）
+public/voice/

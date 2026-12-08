@@ -1,0 +1,59 @@
+{
+  "draft": {
+    "file": "rec/demo-take-20261129T021134.webm",
+    "startFromSec": 11.6,
+    "endAtSec": 26.1,
+    "playbackRate": 1.13,
+    "focus": {
+      "x": 340,
+      "y": 100,
+      "w": 960,
+      "h": 656
+    },
+    "focusFrom": 157,
+    "focusTo": 217
+  },
+  "switch": {
+    "file": "rec/demo-take-20261129T021134.webm",
+    "startFromSec": 26.1,
+    "endAtSec": 30.5,
+    "playbackRate": 0.85,
+    "focus": {
+      "x": 883,
+      "y": 0,
+      "w": 757,
+      "h": 214.5
+    },
+    "focusFrom": 0,
+    "focusTo": 24
+  },
+  "confirm": {
+    "file": "rec/demo-take-20261129T021134.webm",
+    "startFromSec": 30.5,
+    "endAtSec": 33.5,
+    "playbackRate": 0.85,
+    "focus": {
+      "x": 759,
+      "y": 0,
+      "w": 881,
+      "h": 372
+    },
+    "focusFrom": 53,
+    "focusTo": 113
+  },
+  "history": {
+    "file": "rec/demo-take-20261129T021134.webm",
+    "startFromSec": 35,
+    "endAtSec": 42.7,
+    "playbackRate": 0.86,
+    "focus": {
+      "x": 320,
+      "y": 257,
+      "w": 1000,
+      "h": 420
+    },
+    "focusFrom": 17,
+    "focusTo": 77
+  },
+  "list": null
+}

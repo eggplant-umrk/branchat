@@ -1,0 +1,66 @@
+{
+  "_説明": "ナレーションの元（make-voice.mjs と script.md が使う）。scene は src/v2/scenes.tsx の V2_DURATION の名前。offset は場面の頭から声を始めるまでの秒。text は読む文（字幕とは別。字幕は画面のまま）。file は声のファイル（public/ から）。11/29 夜：営業→PM の流れに合わせ、switch と history を足し、list を外した（声は --only で 2 場面だけ作る）",
+  "style": "Calm, warm and clear Japanese narration for a short product demo video. Unhurried, natural pace (about 6 to 7 morae per second). Friendly but not excited. Read each line exactly as written. Make every <long pause> a clear silence of about one second.",
+  "lines": [
+    {
+      "scene": "problem",
+      "offset": 0.5,
+      "text": "値引きは5%まで。……でも、誰が、いつ決めたっけ？　流れていくチャットには、決まったことが残らない。",
+      "file": "voice/01-problem.wav"
+    },
+    {
+      "scene": "talk",
+      "offset": 0.4,
+      "text": "だから、議題ごとに「話し合い」を分けて話す。",
+      "file": "voice/02-talk.wav"
+    },
+    {
+      "scene": "draft",
+      "offset": 0.5,
+      "text": "話し合いは、Geminiが読んで、決まったこと、やること、保留に分けて下書きします。どのメッセージから拾ったかも、いっしょに。",
+      "file": "voice/03-draft.wav"
+    },
+    {
+      "scene": "switch",
+      "offset": 0.4,
+      "file": "voice/v4-switch.wav",
+      "text": "ここで、反映する側のPMに切り替えます。"
+    },
+    {
+      "scene": "confirm",
+      "offset": 0.4,
+      "text": "中身を確かめて、「反映する」を押すのは、管理する人です。",
+      "file": "voice/04-confirm.wav"
+    },
+    {
+      "scene": "history",
+      "offset": 0.4,
+      "file": "voice/v4-history.wav",
+      "text": "変わった記録には、いつ、誰が、どの話し合いから決めたかが残ります。"
+    },
+    {
+      "scene": "words",
+      "offset": 0.4,
+      "text": "ブランチやマージといった、むずかしい言葉は使いません。ふだんの言葉で使えます。",
+      "file": "voice/06-words.wav"
+    },
+    {
+      "scene": "stack",
+      "offset": 0.5,
+      "text": "下書きを作るAIは、ふだんはGoogleのGeminiです。",
+      "file": "voice/07-stack.wav"
+    },
+    {
+      "scene": "community",
+      "offset": 0.2,
+      "text": "PTAや自治会でも。人が替わっても、決まったことが引き継がれます。",
+      "file": "voice/08-community.wav"
+    },
+    {
+      "scene": "ending",
+      "offset": 0.3,
+      "text": "ブランチャット。決まったことが残るチャットです。",
+      "file": "voice/09-ending.wav"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "branchchat",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "standalone:copy": "node scripts/copy-standalone-assets.mjs",
+    "db:start": "supabase start",
+    "db:reset": "supabase db reset",
+    "db:test": "supabase test db",
+    "db:test:pglite": "node tests/sql-pglite/run.mjs",
+    "db:types": "supabase gen types typescript --local > lib/types/database.generated.ts",
+    "seed": "tsx scripts/seed.ts",
+    "test:e2e": "next build && playwright test",
+    "test:unit": "node --import tsx --test \"tests/unit/**/*.test.ts\"",
+    "test:prod": "node tests/prod/prod-check.mjs",
+    "wait:deploy": "tsx scripts/wait-deploy.ts",
+    "test:prod:after-deploy": "tsx scripts/wait-deploy.ts && node tests/prod/prod-check.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "dotenv": "^18.0.10",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "supabase": "^3.4.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* アプリと同じ色（indigo-600 / slate-50 / slate-900）。日本語は手元の Noto Sans JP を優先 */
+html,
+body {
+  font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}

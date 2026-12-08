@@ -1,0 +1,27 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // 公開版（クラウドの Supabase）に送る設定だけを書いたファイル（リーダー、2026-11-28）
+  // 送り方：npx supabase config diff --workdir supabase/hosted → 中身を確かめてから
+  //         npx supabase config push --workdir supabase/hosted --remote=bkldkktieljqafmgcblf --yes
+  // 手元の開発用の設定は supabase/config.jsonc（こちらは書いた項目だけが送られ、ほかは変わらない）
+  "project_id": "branchchat",
+  "auth": {
+    "site_url": "https://branchat.lolipop-now.app",
+    "additional_redirect_urls": ["https://branchat.lolipop-now.app", "http://127.0.0.1:3000", "http://localhost:3000"],
+    // 新しいユーザーの登録は有効のまま（止めると匿名ログインも断られる）。誰を通すかは下の hook で決める
+    "enable_signup": true,
+    // 「デモで入る」に要る
+    "enable_anonymous_sign_ins": true,
+    // 匿名と、許可した人の一覧（public.signup_allowlist）のメールだけを通す（migration 0020）
+    "hook": {
+      "before_user_created": {
+        "enabled": true,
+        "uri": "pg-functions://postgres/public/hook_before_user_created"
+      }
+    },
+    // 匿名ログインの上限（1 つの IP あたり 1 時間）。デモ 1 回で 2 回使う（視点の切り替え）ので、30 → 60（持ち主の決まり、2026-11-29）
+    "rate_limit": {
+      "anonymous_users": 60
+    }
+  }
+}

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* 見た目の基本：白と slate の灰色、強調は indigo。担当はこのファイルを書き換えない（リーダーだけ） */
+
+@theme inline {
+  --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* 触る機器・狭い画面の入力欄（第9周）。広い画面（マウス）の見た目は変えない */
+@media (pointer: coarse), (max-width: 639.98px) {
+  /* iPhone の Safari は 16px より小さい入力欄に触れると画面を拡大し、横が切れる。だから 16px 以上にする。
+     部品の text-sm・text-xs に勝つように、レイヤーの外に書く（Tailwind の指定はレイヤーの中なので !important は要らない）。
+     1rem も見るのは、文字を大きくする設定の人の大きさを保つため */
+  input:not(
+      [type="checkbox"],
+      [type="radio"],
+      [type="button"],
+      [type="submit"],
+      [type="reset"],
+      [type="image"],
+      [type="file"],
+      [type="range"],
+      [type="color"],
+      [type="hidden"]
+    ),
+  textarea,
+  select {
+    font-size: max(16px, 1rem);
+  }
+
+  /* 文字が大きくなった入力欄が、置き場所より横に広がらないように（部品の max-w-… などが勝つように base に書く） */
+  @layer base {
+    input,
+    textarea,
+    select {
+      min-width: 0;
+      max-width: 100%;
+    }
+  }
+}

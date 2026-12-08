@@ -1,0 +1,33 @@
+{
+  "name": "branchat-video",
+  "private": true,
+  "version": "0.0.0",
+  "description": "branchat のデモ動画（Remotion）。アプリとは別の package.json",
+  "scripts": {
+    "studio": "remotion studio",
+    "record": "node record/record-demo.cjs",
+    "apply-take": "node record/apply-take.cjs",
+    "render": "remotion render Demo out/branchat-demo.mp4",
+    "render:draft": "remotion render Demo out/branchat-demo-draft.mp4",
+    "still": "remotion still Demo out/still.png --frame=1000",
+    "typecheck": "tsc --noEmit",
+    "voice": "node narration/make-voice.mjs",
+    "voice:dry": "node narration/make-voice.mjs --dry-run",
+    "voice:split": "node narration/make-voice.mjs --split-only",
+    "check-audio": "node narration/check-audio.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/noto-sans-jp": "5.3.1",
+    "@remotion/cli": "4.0.547",
+    "@remotion/tailwind-v4": "4.0.547",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547",
+    "tailwindcss": "4.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "fps": 30,
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "segments": [
+    {
+      "scene": "problem",
+      "file": "voice/01-problem.wav",
+      "startFrame": 15,
+      "durationFrames": 242
+    },
+    {
+      "scene": "talk",
+      "file": "voice/02-talk.wav",
+      "startFrame": 312,
+      "durationFrames": 97
+    },
+    {
+      "scene": "draft",
+      "file": "voice/03-draft.wav",
+      "startFrame": 525,
+      "durationFrames": 269
+    },
+    {
+      "scene": "switch",
+      "file": "voice/v4-switch.wav",
+      "startFrame": 972,
+      "durationFrames": 98
+    },
+    {
+      "scene": "confirm",
+      "file": "voice/04-confirm.wav",
+      "startFrame": 1152,
+      "durationFrames": 121
+    },
+    {
+      "scene": "history",
+      "file": "voice/v4-history.wav",
+      "startFrame": 1362,
+      "durationFrames": 168
+    },
+    {
+      "scene": "words",
+      "file": "voice/06-words.wav",
+      "startFrame": 1812,
+      "durationFrames": 155
+    },
+    {
+      "scene": "stack",
+      "file": "voice/07-stack.wav",
+      "startFrame": 2055,
+      "durationFrames": 116
+    },
+    {
+      "scene": "community",
+      "file": "voice/08-community.wav",
+      "startFrame": 2286,
+      "durationFrames": 145
+    },
+    {
+      "scene": "ending",
+      "file": "voice/09-ending.wav",
+      "startFrame": 2499,
+      "durationFrames": 101
+    }
+  ]
+}
